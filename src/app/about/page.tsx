@@ -64,13 +64,13 @@ export default function AboutPage() {
 
                 <div className="prose prose-lg text-gray-600 mb-16">
                     <p className="mb-6">
-                        Hello! I'm Bruce Bainomugisha, a passionate Software Engineer with a unique blend of skills in Web Development and Data Science.
+                        Hello! I&apos;m Bruce Bainomugisha, a passionate Software Engineer with a unique blend of skills in Web Development and Data Science.
                     </p>
                     <p className="mb-6">
-                        My journey began with a curiosity for how things work, which led me to explore the world of code. Over the years, I've honed my skills in building robust web applications using modern technologies like React, Next.js, and Node.js.
+                        My journey began with a curiosity for how things work, which led me to explore the world of code. Over the years, I&apos;ve honed my skills in building robust web applications using modern technologies like React, Next.js, and Node.js.
                     </p>
                     <p className="mb-6">
-                        Simultaneously, my interest in data drove me to delve into Data Science. I love uncovering hidden patterns in data and using machine learning to solve complex problems. Whether it's crafting a pixel-perfect UI or training a predictive model, I bring dedication and precision to every project.
+                        Simultaneously, my interest in data drove me to delve into Data Science. I love uncovering hidden patterns in data and using machine learning to solve complex problems. Whether it&apos;s crafting a pixel-perfect UI or training a predictive model, I bring dedication and precision to every project.
                     </p>
                 </div>
 

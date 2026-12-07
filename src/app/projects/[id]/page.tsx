@@ -2,7 +2,8 @@ import React from 'react';
 import { projects } from '@/lib/data';
 import { notFound } from 'next/navigation';
 import { Button } from '@/components/ui/Button';
-import { Github, ExternalLink, ArrowLeft } from 'lucide-react';
+import { ExternalLink, ArrowLeft } from 'lucide-react';
+import { GitHubIcon } from '@/components/ui/BrandIcons';
 import Link from 'next/link';
 import { ImageGallery } from '@/components/ui/ImageGallery';
 
@@ -107,7 +108,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                         <div className="space-y-4">
                             {project.github && (
                                 <Button href={project.github} variant="outline" className="w-full justify-center gap-2">
-                                    <Github size={20} />
+                                    <GitHubIcon size={20} />
                                     View Source
                                 </Button>
                             )}
