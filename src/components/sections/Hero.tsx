@@ -10,7 +10,7 @@ export const Hero = () => {
                     {/* Text Content */}
                     <div className="mb-12 lg:mb-0">
                         <h1 className="text-4xl lg:text-6xl font-bold text-black tracking-tight mb-6">
-                            Hi, I'm <span className="text-primary">Bruce</span>.
+                            Hi, I&apos;m <span className="text-primary">Bruce</span>.
                             <br />
                             <span className="text-3xl lg:text-5xl text-gray-700 mt-2 block">
                                 Software Engineer

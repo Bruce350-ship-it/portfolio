@@ -1,5 +1,6 @@
 import React from 'react';
-import { Github, Linkedin, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
+import { GitHubIcon, LinkedInIcon } from '@/components/ui/BrandIcons';
 
 export const Footer = () => {
     return (
@@ -13,11 +14,11 @@ export const Footer = () => {
 
                     <div className="flex space-x-6">
                         <a href="https://github.com/Bruce350-ship-it" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">
-                            <Github size={24} />
+                            <GitHubIcon size={24} />
                             <span className="sr-only">GitHub</span>
                         </a>
                         <a href="https://www.linkedin.com/in/bruce-bainomugisha-bab81b197" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">
-                            <Linkedin size={24} />
+                            <LinkedInIcon size={24} />
                             <span className="sr-only">LinkedIn</span>
                         </a>
                         <a href="mailto:bainbruce399@gmail.com" className="hover:text-accent transition-colors">
